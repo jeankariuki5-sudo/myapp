@@ -8,6 +8,8 @@ const ThirdComponent = () => {
     const [height, setHeight] = useState(1.53)
     const [weight, setWeight] = useState(75)
     const [points, setPoints] = useState(25)
+    const [num, setNum] = useState(0)
+    const [numb, setNumb] = useState(100)
 
     return (
         <div>
@@ -31,6 +33,14 @@ const ThirdComponent = () => {
             <p>The current points are:{points}</p>
             <button onClick={() => setPoints(60)}>
                 Update points
+            </button>
+            <p>The current value is:{num}</p>
+            <button onClick={() => setNum(num + 1)}>
+                 Add Number
+            </button>
+            <p>The current value is:{numb}</p>
+            <button onClick={() => setNumb(numb - 1)}>
+                Subtract Number
             </button>
         </div>
     )

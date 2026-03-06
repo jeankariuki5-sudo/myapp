@@ -36,3 +36,11 @@
     transform: rotate(360deg);
   }
 }
+
+.navlinks{
+  margin-right: 10px;
+  background-color: chocolate;
+  padding: 10px;
+  color: white;
+  text-decoration: none;
+}
